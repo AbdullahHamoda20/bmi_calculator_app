@@ -14,14 +14,15 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       title: 'Bmi App',
 
       initialRoute: AppRoutes.homeScreen,
 
       routes: {
-        AppRoutes.homeScreen : (context)=>HomeScreen(),
-        AppRoutes.operationScreen : (context)=>OperationScreen(),
-        AppRoutes.resultScreen : (context)=>ResultScreen(),
+        AppRoutes.homeScreen : (context)=>const HomeScreen(),
+        AppRoutes.operationScreen : (context)=>const OperationScreen(),
+        AppRoutes.resultScreen : (context)=>const ResultScreen(),
       },
 
     );
