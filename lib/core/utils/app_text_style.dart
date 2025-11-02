@@ -8,6 +8,16 @@ abstract class AppTextStyle{
       fontWeight:FontWeight.bold ,
       color: AppColors.whiteColor
   );
+  static final TextStyle bold20White = GoogleFonts.dmSans(
+      fontSize:20,
+      fontWeight:FontWeight.bold ,
+      color: AppColors.whiteColor
+  );
+  static final TextStyle bold35White = GoogleFonts.dmSans(
+      fontSize:35,
+      fontWeight:FontWeight.bold ,
+      color: AppColors.whiteColor
+  );
   static final TextStyle bold22White = GoogleFonts.dmSans(
       fontSize:22,
       fontWeight:FontWeight.bold ,
@@ -15,6 +25,11 @@ abstract class AppTextStyle{
   );
   static final TextStyle medium24White = GoogleFonts.dmSans(
       fontSize:24,
+      fontWeight:FontWeight.w500 ,
+      color: AppColors.whiteColor
+  );
+  static final TextStyle medium18White = GoogleFonts.dmSans(
+      fontSize:18,
       fontWeight:FontWeight.w500 ,
       color: AppColors.whiteColor
   );
